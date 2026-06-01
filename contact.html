@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - KREATEADS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+    <img src="logo.jpg" alt="KREATEADS Logo">
+</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="contact-page">
+
+    <h1>Contact KREATEADS</h1>
+
+    <p>
+        Let's discuss your next creative project and bring your ideas to life.
+    </p>
+
+</section>
+
+<section class="contact-container">
+
+    <div class="contact-form">
+
+        <h2>Start Your Project</h2>
+<p>Tell us about your project requirements and our team will contact you shortly.</p>
+
+        <form onsubmit="showMessage(event)">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <select required>
+                <option value="">Select Service Required</option>
+                <option>Brand Identity & Branding</option>
+                <option>Website Development</option>
+                <option>Digital Marketing</option>
+                <option>Social Media Management</option>
+                <option>Graphic Design</option>
+                <option>SEO Optimization</option>
+                <option>Advertising Campaign</option>
+            </select>
+
+            <select required>
+                <option value="">Select Project Budget</option>
+                <option>Below ₹25,000</option>
+                <option>₹25,000 - ₹50,000</option>
+                <option>₹50,000 - ₹1,00,000</option>
+                <option>₹1,00,000 - ₹2,50,000</option>
+                <option>₹2,50,000 - ₹5,00,000</option>
+                <option>Above ₹5,00,000</option>
+            </select>
+
+            <textarea rows="6"
+                placeholder="Describe Your Project Requirements"
+                required></textarea>
+
+            <button type="submit">Submit Inquiry</button>
+
+            <p id="successMessage"></p>
+
+        </form>
+
+    </div>
+
+    <div class="contact-info">
+
+        <h2>Contact Information</h2>
+
+        <p><strong>Company:</strong> KREATEADS</p>
+
+        <p><strong>Email:</strong> info@kreateads.com</p>
+
+        <p><strong>Phone:</strong> +91 9856217890</p>
+
+        <p><strong>Location:</strong> Hyderabad, Telangana</p>
+
+        <p><strong>Working Hours:</strong> Monday - Saturday, 9 AM - 6 PM</p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>KREATEADS</h3>
+
+    <p>Creative Branding & Digital Solutions</p>
+
+    <p>Email: info@kreateads.com</p>
+
+    <p>Phone: +91 9856217890</p>
+
+    <p>Hyderabad, Telangana</p>
+
+    <p>© 2026 KREATEADS. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+function showMessage(event)
+{
+    event.preventDefault();
+
+    document.getElementById("successMessage").innerHTML =
+    "✅ Thank you for contacting KREATEADS.";
+
+    document.getElementById("successMessage").style.color = "green";
+    document.getElementById("successMessage").style.fontWeight = "bold";
+    document.getElementById("successMessage").style.marginTop = "15px";
+
+    event.target.reset();
+}
+
+</script>
+
+</body>
+</html>
+```
